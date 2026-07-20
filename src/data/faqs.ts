@@ -1,0 +1,21 @@
+import type { FAQItem } from "./types";
+
+export const faqs: FAQItem[] = [
+  { category: "Orders & Shipping", question: "How long does shipping take within the Philippines?", answer: "Metro Manila orders arrive within 2–3 business days. Provincial orders typically arrive within 5–7 business days. You'll receive a tracking link the moment your order ships." },
+  { category: "Orders & Shipping", question: "Do you ship internationally?", answer: "Yes — we currently ship to Singapore, Hong Kong, Japan, Australia, the US, and Canada. International delivery takes 7–14 business days, and duties are calculated at checkout so there are no surprises." },
+  { category: "Orders & Shipping", question: "How much is shipping?", answer: "Shipping is free for orders over ₱2,500 anywhere in the Philippines. Below that, Metro Manila delivery is ₱99 and provincial delivery is ₱149." },
+  { category: "Orders & Shipping", question: "Can I change or cancel my order?", answer: "We can modify or cancel any order within 12 hours of placement. Message us at hello@mrkn.ph with your order number and we'll take care of it." },
+  { category: "Returns & Exchanges", question: "What is your return policy?", answer: "Unworn items with tags can be returned within 30 days for a full refund or exchange. Returns are free — we'll send a courier to pick up the package." },
+  { category: "Returns & Exchanges", question: "How do I exchange for a different size?", answer: "Start an exchange from your profile's order history or email us. We ship the new size as soon as the courier scans your return — you don't have to wait for it to arrive back." },
+  { category: "Products & Sizing", question: "How do MRKN sizes fit?", answer: "Our fit is true to size with a slightly relaxed cut designed for movement. If you're between sizes, we recommend sizing down for a closer fit. Every product page includes a detailed size guide." },
+  { category: "Products & Sizing", question: "What fabrics do you use?", answer: "We use lightweight technical knits selected for heat and humidity — quick-drying, sweat-wicking, and soft matte in finish. We're progressively moving our line to recycled fibers, starting with the Core Essentials collection." },
+  { category: "Products & Sizing", question: "How should I care for my MRKN pieces?", answer: "Machine wash cold with like colors, hang dry away from direct sunlight, and skip the fabric softener — it coats technical fibers and reduces wicking. Cared for this way, your gear will outlast your training plan." },
+  { category: "Impact & Donations", question: "How much of my purchase goes to animal welfare?", answer: "A fixed percentage of revenue — not profit — from every order is donated to our partner shelters and rescue organizations. We publish the exact figures in our annual Impact Report." },
+  { category: "Impact & Donations", question: "Which organizations do you support?", answer: "We partner with five organizations across the Philippines focused on rescue, shelter, rehabilitation, and adoption. You can meet each partner on our Impact page." },
+  { category: "Impact & Donations", question: "Can I verify where the donations go?", answer: "Yes. Transparency is a core value — every year we publish an Impact Report with donation totals, partner breakdowns, and stories from the shelters. No vague claims, just receipts." },
+  { category: "Community", question: "How do I join an MRKN community run?", answer: "All upcoming runs are listed on our Community page. They're free and open to everyone — walkers, joggers, and racers alike. Just reserve a spot and show up. Finishing is the only pace requirement." },
+  { category: "Community", question: "Do I need to be a runner to join events?", answer: "Not at all. Our wellness sessions, volunteer days, and adoption drives are open to everyone. The community is about moving with purpose, at whatever pace that means for you." },
+  { category: "Community", question: "How can my organization partner with MRKN?", answer: "We're always open to shelters, mental health advocates, and community groups who share our mission. Reach out through the contact page and our partnerships team will respond within a week." },
+];
+
+export const faqCategories = Array.from(new Set(faqs.map((f) => f.category)));

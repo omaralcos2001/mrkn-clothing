@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    @apply bg-paper text-jet font-sans;
+  }
+
+  ::selection {
+    @apply bg-jet text-paper;
+  }
+
+  /* Accessible focus states */
+  :focus-visible {
+    @apply outline-none ring-1 ring-jet ring-offset-2 ring-offset-paper;
+  }
+
+  .dark-section :focus-visible {
+    @apply ring-paper ring-offset-jet;
+  }
+}
+
+@layer components {
+  .container-mrkn {
+    @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12;
+  }
+
+  .micro-label {
+    @apply text-[11px] font-medium uppercase tracking-[0.25em];
+  }
+
+  .heading-xl {
+    @apply text-4xl font-medium tracking-tight sm:text-5xl lg:text-6xl xl:text-7xl;
+  }
+
+  .heading-lg {
+    @apply text-3xl font-medium tracking-tight sm:text-4xl lg:text-5xl;
+  }
+
+  .heading-md {
+    @apply text-2xl font-medium tracking-tight sm:text-3xl;
+  }
+
+  .link-underline {
+    @apply relative inline-block after:absolute after:bottom-0 after:left-0 after:h-px after:w-full after:origin-right after:scale-x-0 after:bg-current after:transition-transform after:duration-300 after:ease-luxe hover:after:origin-left hover:after:scale-x-100;
+  }
+}
+
+/* Hide scrollbar for horizontal carousels while keeping scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
